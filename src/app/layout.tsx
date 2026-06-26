@@ -16,7 +16,7 @@ export const viewport = {
   themeColor: "#8DB48E",
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="zh-CN" className="h-full antialiased">
       <head>
@@ -34,3 +34,4 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
