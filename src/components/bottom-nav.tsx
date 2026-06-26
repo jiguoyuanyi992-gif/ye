@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, HeartPulse, TrendingUp, BarChart3 } from "lucide-react";
+import { Home, HeartPulse, TrendingUp, BarChart3, Moon } from "lucide-react";
 import { sounds } from "@/lib/sounds";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
   { href: "/", label: "首页", icon: Home },
   { href: "/bp-record", label: "记录", icon: HeartPulse },
+  { href: "/sleep", label: "助眠", icon: Moon },
   { href: "/bp-trend", label: "趋势", icon: TrendingUp },
   { href: "/stats", label: "统计", icon: BarChart3 },
 ];

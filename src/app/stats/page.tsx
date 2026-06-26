@@ -3,6 +3,7 @@
 import { useStats } from "@/hooks/use-stats";
 import { StatsRing } from "@/components/stats-ring";
 import { AchievementCalendar } from "@/components/achievement-calendar";
+import { MonthlyInsight } from "@/components/monthly-insight";
 import { PageTransition } from "@/components/page-transition";
 import { motion } from "framer-motion";
 
@@ -24,7 +25,6 @@ export default function StatsPage() {
       <h1 className="text-xl font-semibold text-[#4A5D4A] mb-6">本月统计</h1>
 
       <motion.div variants={containerVariants} initial="hidden" animate="show" className="space-y-4">
-        {/* Adherence Ring */}
         <motion.div variants={itemVariants}>
           <article className="flex flex-col items-center gap-4 rounded-3xl bg-white/70 backdrop-blur-xl border border-white/30 p-6 shadow-sm">
             <div className="relative flex items-center justify-center">
@@ -34,9 +34,13 @@ export default function StatsPage() {
           </article>
         </motion.div>
 
-        {/* Achievement Calendar — game-style check-in grid */}
         <motion.div variants={itemVariants}>
           <AchievementCalendar />
+        </motion.div>
+
+        {/* Monthly Health Insights */}
+        <motion.div variants={itemVariants}>
+          <MonthlyInsight />
         </motion.div>
       </motion.div>
     </PageTransition>
